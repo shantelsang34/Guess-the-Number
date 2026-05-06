@@ -1,0 +1,13 @@
+import random
+computer_number=random.randint(1,10)
+for i in range (6):
+    user_guess=int(input())
+    if (computer_number>user_guess):
+        print("Number is Low")
+    elif(computer_number<user_guess):
+        print("Number is High")
+    else:
+        print("congrates!,guess is correct")
+        break
+if(user_guess!=computer_number):
+        print("The Number is",computer_number)
